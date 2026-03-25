@@ -1,6 +1,5 @@
 # Summary Report — Image Recommendation System
 
----
 
 ## 1. Introduction
 
@@ -182,7 +181,4 @@ From a technical perspective, a linear SVM is a solid choice: fast to train, int
 * Pandas: user profile analysis — [https://pandas.pydata.org](https://pandas.pydata.org)
 * Matplotlib: visualizations — [https://matplotlib.org](https://matplotlib.org)
 
----
-
-Si tu veux, je peux aussi te faire une version **plus naturelle/orale** (style présentation) ou **simplifiée** 👍
 
