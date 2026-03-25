@@ -1,0 +1,216 @@
+[
+  {
+    "user_id": "utilisateur_001",
+    "preferred_topic": "gray",
+    "favorite_colors": [
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "vert"
+    ],
+    "favorite_orientation": "paysage",
+    "favorite_size": "moyenne",
+    "favorite_tags": [
+      "france",
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "vert",
+      "rose",
+      "turquoise",
+      "paris",
+      "bleu"
+    ],
+    "favorite_images": [
+      "79.jpg",
+      "96.jpg",
+      "36.jpg",
+      "32.jpg",
+      "29.jpg",
+      "18.jpg",
+      "14.jpg",
+      "88.jpg",
+      "70.jpg",
+      "12.jpg",
+      "76.jpg",
+      "55.jpg",
+      "5.jpg",
+      "4.jpg",
+      "28.jpg",
+      "30.jpg",
+      "65.jpg",
+      "78.jpg",
+      "72.jpg",
+      "26.jpg"
+    ]
+  },
+  {
+    "user_id": "utilisateur_002",
+    "preferred_topic": "galant",
+    "favorite_colors": [
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "vert"
+    ],
+    "favorite_orientation": "paysage",
+    "favorite_size": "moyenne",
+    "favorite_tags": [
+      "france",
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "vert",
+      "eiffel",
+      "tower",
+      "paris",
+      "turquoise"
+    ],
+    "favorite_images": [
+      "55.jpg",
+      "29.jpg",
+      "59.jpg",
+      "77.jpg",
+      "36.jpg",
+      "1.jpg",
+      "99.jpg",
+      "21.jpg",
+      "91.jpg",
+      "56.jpg",
+      "44.jpg",
+      "20.jpg",
+      "28.jpg",
+      "14.jpg",
+      "12.jpg",
+      "49.jpg",
+      "13.jpg",
+      "46.jpg",
+      "45.jpg",
+      "79.jpg"
+    ]
+  },
+  {
+    "user_id": "utilisateur_003",
+    "preferred_topic": "colours",
+    "favorite_colors": [
+      "gris",
+      "noir",
+      "marron",
+      "blanc",
+      "rose"
+    ],
+    "favorite_orientation": "paysage",
+    "favorite_size": "moyenne",
+    "favorite_tags": [
+      "france",
+      "gris",
+      "noir",
+      "marron",
+      "blanc",
+      "rose",
+      "paris",
+      "that",
+      "this",
+      "took"
+    ],
+    "favorite_images": [
+      "79.jpg",
+      "69.jpg",
+      "16.jpg",
+      "49.jpg",
+      "11.jpg",
+      "71.jpg",
+      "38.jpg",
+      "82.jpg",
+      "81.jpg",
+      "47.jpg",
+      "74.jpg",
+      "25.jpg",
+      "92.jpg",
+      "9.jpg"
+    ]
+  },
+  {
+    "user_id": "utilisateur_004",
+    "preferred_topic": "excursion",
+    "favorite_colors": [
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "bleu"
+    ],
+    "favorite_orientation": "paysage",
+    "favorite_size": "moyenne",
+    "favorite_tags": [
+      "france",
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "paris",
+      "beautiful",
+      "bleu",
+      "most",
+      "orange"
+    ],
+    "favorite_images": [
+      "64.jpg",
+      "11.jpg",
+      "30.jpg",
+      "13.jpg",
+      "49.jpg",
+      "36.jpg",
+      "59.jpg",
+      "83.jpg",
+      "47.jpg",
+      "21.jpg"
+    ]
+  },
+  {
+    "user_id": "utilisateur_005",
+    "preferred_topic": "been",
+    "favorite_colors": [
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "rose"
+    ],
+    "favorite_orientation": "paysage",
+    "favorite_size": "moyenne",
+    "favorite_tags": [
+      "france",
+      "gris",
+      "blanc",
+      "noir",
+      "marron",
+      "rose",
+      "turquoise",
+      "bleu",
+      "paris",
+      "eiffel"
+    ],
+    "favorite_images": [
+      "40.jpg",
+      "87.jpg",
+      "35.jpg",
+      "91.jpg",
+      "89.jpg",
+      "84.jpg",
+      "10.jpg",
+      "79.jpg",
+      "83.jpg",
+      "22.jpg",
+      "70.jpg",
+      "95.jpg",
+      "32.jpg",
+      "21.jpg",
+      "61.jpg"
+    ]
+  }
+]
